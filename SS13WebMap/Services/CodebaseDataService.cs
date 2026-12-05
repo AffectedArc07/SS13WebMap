@@ -1077,6 +1077,10 @@ namespace SS13WebMap.Services {
                             [ "Base Map", "delta", "1" ],
                         ]
                     },
+                    new() { MapId = "lazarus", MapName = "Lazarus Colony (NSС Lazarus) / Лазарус", Layers = [
+                            [ "Base Map", "lazarus", "1" ],
+                        ]
+                    },
                     new() { MapId = "nova", MapName = "Nova Station (NSS Nova) / Нова", Layers = [
                             [ "First Floor", "nova", "1" ],
                             [ "Second Floor", "nova", "2" ],

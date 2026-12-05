@@ -6,9 +6,9 @@ namespace SS13WebMap {
             // Create builder
             WebApplicationBuilder builder = WebApplication.CreateBuilder(args);
 
-            // Add controllers and razor runtime compilation
+            // Add controllers and services
             builder.Services.AddControllersWithViews();
-            builder.Services.AddRazorPages().AddRazorRuntimeCompilation();
+            builder.Services.AddRazorPages();
             builder.Services.AddSingleton<ICodebaseDataService, CodebaseDataService>();
 
             WebApplication app = builder.Build();
