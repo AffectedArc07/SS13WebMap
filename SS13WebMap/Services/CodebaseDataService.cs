@@ -203,6 +203,30 @@ namespace SS13WebMap.Services {
                 ]
             });
 
+            // Azure Peak
+            CodebaseData.Add("azurepeak", new() {
+                CodebaseId = "azurepeak",
+                CodebaseName = "Azure Peak",
+                FancySupport = false,
+                IsAdult = true,
+                GameMaps = [
+                    new() { MapId = "dunworld", MapName = "Dun World", MapWidth = 255, MapHeight = 450, Layers = [
+                            [ "Underground", "dun_world", "1" ],
+                            [ "Ground Level", "dun_world", "2" ],
+                            [ "Layer 2", "dun_world", "3" ],
+                            [ "Layer 3", "dun_world", "4" ],
+                        ]
+                    },
+                    new() { MapId = "pilgrim", MapName = "Pilgrim", MapWidth = 320, MapHeight = 380, Layers = [
+                            [ "Underground", "jagged_jaw", "1" ],
+                            [ "Ground Level", "jagged_jaw", "2" ],
+                            [ "Layer 2", "jagged_jaw", "3" ],
+                            [ "Layer 3", "jagged_jaw", "4" ],
+                        ]
+                    },
+                ]
+            });
+
             // BeeStation
             CodebaseData.Add("bee", new() {
                 CodebaseId = "bee",
