@@ -978,6 +978,11 @@ namespace SS13WebMap.Services {
                             [ "Bottom Deck", "Tycoon2", "1" ],
                         ]
                     },
+                    new() { MapId = "vonneumann", MapName = "Von Neumann", MapWidth = 200, MapHeight = 200,
+                        Layers = [
+                            [ "Main Deck", "vnmk3", "1" ],
+                        ]
+                    },
                 ]
             });
 
